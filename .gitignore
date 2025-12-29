@@ -13,3 +13,4 @@ config-instance.production.toml
 *.js.map
 /dist
 /scripts
+config.bat
